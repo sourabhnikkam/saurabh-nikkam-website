@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# local preview tooling for Claude (not part of the website)
+.claude/
+
+# private content brief and stray pasted images
+writing-block.md
+image-*.png
+
+# unused black-and-white logo experiments
+assets/logos/mono/
